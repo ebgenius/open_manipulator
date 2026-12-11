@@ -6,7 +6,7 @@
          <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-               <mesh filename="${meshes_file_direction}/base_unit.stl" scale="0.001 0.001 0.001" />
+               <mesh filename="${meshes_file_direction}/base_unit.glb" scale="0.001 0.001 0.001" />
             </geometry>
             <material name="grey">
                <color rgba="0.2 0.2 0.2 1" />
@@ -36,7 +36,7 @@
          <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-               <mesh filename="${meshes_file_direction}/link1.stl" scale="0.001 0.001 0.001" />
+               <mesh filename="${meshes_file_direction}/link1.glb" scale="0.001 0.001 0.001" />
             </geometry>
             <material name="grey">
                <color rgba="0.2 0.2 0.2 1" />
@@ -66,7 +66,7 @@
          <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-               <mesh filename="${meshes_file_direction}/link2.stl" scale="0.001 0.001 0.001" />
+               <mesh filename="${meshes_file_direction}/link2.glb" scale="0.001 0.001 0.001" />
             </geometry>
             <material name="grey">
                <color rgba="0.2 0.2 0.2 1" />
@@ -96,7 +96,7 @@
          <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-               <mesh filename="${meshes_file_direction}/link3.stl" scale="0.001 0.001 0.001" />
+               <mesh filename="${meshes_file_direction}/link3.glb" scale="0.001 0.001 0.001" />
             </geometry>
             <material name="grey">
                <color rgba="0.2 0.2 0.2 1" />
@@ -126,7 +126,7 @@
          <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-               <mesh filename="${meshes_file_direction}/link4.stl" scale="0.001 0.001 0.001" />
+               <mesh filename="${meshes_file_direction}/link4.glb" scale="0.001 0.001 0.001" />
             </geometry>
             <material name="grey">
                <color rgba="0.2 0.2 0.2 1" />
@@ -156,7 +156,7 @@
          <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-               <mesh filename="${meshes_file_direction}/link5.stl" scale="0.001 0.001 0.001" />
+               <mesh filename="${meshes_file_direction}/link5.glb" scale="0.001 0.001 0.001" />
             </geometry>
             <material name="grey">
                <color rgba="0.2 0.2 0.2 1" />
@@ -186,7 +186,7 @@
          <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-               <mesh filename="${meshes_file_direction}/link6.stl" scale="0.001 0.001 0.001" />
+               <mesh filename="${meshes_file_direction}/link6.glb" scale="0.001 0.001 0.001" />
             </geometry>
             <material name="grey">
                <color rgba="0.2 0.2 0.2 1" />
