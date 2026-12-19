@@ -67,12 +67,15 @@ jobs:
           fi
 
       - name: Prepare the dependency manifest
+        id: manifest
         shell: bash
         run: |
-          cp ros_ws/src/open_manipulator_ci.repos "$RUNNER_TEMP/ci.repos"
+          manifest=$(mktemp)
+          echo "path=$manifest" >> "$GITHUB_OUTPUT"
+          cp ros_ws/src/open_manipulator_ci.repos "$manifest"
           # The Dynamixel driver still overrides APIs removed in ros2_control 6.12.
           if [[ "${{ matrix.ros_distribution }}" == lyrical ]]; then
-            cat >> "$RUNNER_TEMP/ci.repos" <<'EOF'
+            cat >> "$manifest" <<'EOF'
 
             ros2_control:
               type: git
@@ -88,7 +91,7 @@ jobs:
           target-ros2-distro: ${{ matrix.ros_distribution }}
           colcon-defaults: |
             {"test": {"python-testing": "pytest"}}
-          vcs-repo-file-url: "file://${{ runner.temp }}/ci.repos"
+          vcs-repo-file-url: "file://${{ steps.manifest.outputs.path }}"
           package-name: |
             open_manipulator
             open_manipulator_bringup
