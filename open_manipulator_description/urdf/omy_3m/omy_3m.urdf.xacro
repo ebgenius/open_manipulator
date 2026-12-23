@@ -40,6 +40,15 @@
       </visual>
   </link>
 
+  <!-- Tool mounting face: at end_effector_link, with z pointing out of the wrist -->
+  <link name="$(arg prefix)tool0"/>
+
+  <joint name="$(arg prefix)tool0_joint" type="fixed">
+    <parent link="$(arg prefix)end_effector_link"/>
+    <child link="$(arg prefix)tool0"/>
+    <origin xyz="0 0 0" rpy="${pi/2} 0 0"/>
+  </joint>
+
   <xacro:omy_3m prefix="$(arg prefix)" />
   <xacro:omy_3m_gazebo prefix="$(arg prefix)" />
 
